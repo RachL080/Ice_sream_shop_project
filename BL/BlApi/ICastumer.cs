@@ -1,20 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
+namespace BlApi;
 
-namespace BO
+public interface ICastumer
 {
-    internal interface ICastumer<T>
-    {
-        int Create(T item);
-        T? Read(int id);
-        T? Read(Func<T, bool> filter);
-        IEnumerable<T?> ReadAll(Func<T, bool>? filter = null);
-        void Update(T item);
-        void Delete(int id);
-        public bool IsCustomerExist();
-    }
+    int Create(BO.Castumer item);
+    BO.Castumer? Read(int id);
+    BO.Castumer? Read(Func<BO.Castumer, bool> filter);
+    IEnumerable<BO.Castumer?> ReadAll(Func<BO.Castumer, bool>? filter = null);
+    void Update(BO.Castumer item);
+    void Delete(int id);
+    public bool IsCustomerExist(int customerId);
 }
 

@@ -1,0 +1,17 @@
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.csproj.AssemblyReference.cache
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.AssemblyInfo.cs
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.sourcelink.json
+T:\פרויקט_חדש\bin\BITest.exe
+T:\פרויקט_חדש\bin\BITest.deps.json
+T:\פרויקט_חדש\bin\BITest.runtimeconfig.json
+T:\פרויקט_חדש\bin\BITest.dll
+T:\פרויקט_חדש\bin\BITest.pdb
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.csproj.Up2Date
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.dll
+T:\פרויקט_חדש\BITest\obj\Debug\refint\BITest.dll
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.pdb
+T:\פרויקט_חדש\BITest\obj\Debug\BITest.genruntimeconfig.cache
+T:\פרויקט_חדש\BITest\obj\Debug\ref\BITest.dll

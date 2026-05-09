@@ -108,7 +108,7 @@ namespace DalTest
             string name;
             category cat;
             int price;
-            bool stock;
+            int amount;
 
             Console.WriteLine("Enter the Name of the product:");
             name = Console.ReadLine() ?? "";
@@ -121,44 +121,86 @@ namespace DalTest
             Console.WriteLine("Enter Price:");
             if (!int.TryParse(Console.ReadLine(), out price)) price = 10;
 
-            Console.WriteLine("Is it in stock? (true/false):");
-            if (!bool.TryParse(Console.ReadLine(), out stock)) stock = true;
+            Console.WriteLine("How much is in stock?");
+            if (!int.TryParse(Console.ReadLine(), out amount)) amount = 0;
 
             // קביעת ה-ID: חדש מהקונפיג או הקיים ששלחנו
             //int finalId = (code == 0) ? DataSource.Config.GetProductId : code;//TODO
 
-            return new Prodact(code, name, cat, price, stock);
+            return new Prodact(code, name, cat, price,amount);
         }
-        private static Sail AskSail(int code = 0)
+
+        private static Sale AskSale(int code = 0)
         {
-            int prodId, count, price;
-            bool isForCustomer;
-            DateTime start, end;
-
-            Console.WriteLine("Enter Product ID:");
-            int.TryParse(Console.ReadLine(), out prodId);
-
-            Console.WriteLine("Enter Count:");
-            int.TryParse(Console.ReadLine(), out count);
-
-            Console.WriteLine("Enter Sale Price:");
-            int.TryParse(Console.ReadLine(), out price);
-
-            Console.WriteLine("Is it for specific customer? (true/false):");
-            bool.TryParse(Console.ReadLine(), out isForCustomer);
-
-            Console.WriteLine("Enter Start Date (yyyy-mm-dd):");
-            if (!DateTime.TryParse(Console.ReadLine(), out start)) start = DateTime.Now;
-
-            Console.WriteLine("Enter End Date (yyyy-mm-dd):");
-            if (!DateTime.TryParse(Console.ReadLine(), out end)) end = DateTime.Now.AddDays(7);
-
-            // קביעת ה-ID (חדש מהקונפיג או קיים)
-            int finalId = (code == 0) ? DataSource.Config.GetSailId : code;
-
-            // החזרה לפי הסדר המדויק שהבנאי דורש
-            return new Sail(finalId, prodId, count, price, isForCustomer, start, end);
+            int IdSale;
+            int NumProduct;
+            int AmountForSale;
+            double PriceSale;
+            bool IsClub;
+            DateTime DateStartSale;
+            DateTime DateFinishSale;
+            int day;
+            int select;
+            Console.WriteLine("press ProductId");
+            if (!(int.TryParse(Console.ReadLine(), out NumProduct))) NumProduct = -1;
+            Console.WriteLine("press RequiredItems");
+            if (!(int.TryParse(Console.ReadLine(), out AmountForSale))) AmountForSale = -1;
+            Console.WriteLine("press TotalPrice");
+            if (!(double.TryParse(Console.ReadLine(), out PriceSale))) PriceSale = -1;
+            Console.WriteLine("IsCustomersClub? 0/1");
+            select = int.Parse(Console.ReadLine());
+            switch (select)
+            {
+                case 0:
+                    IsClub = true;
+                    break;
+                case 1:
+                    IsClub = false;
+                    break;
+                default:
+                    IsClub = false;
+                    break;
+            }
+            Console.WriteLine("how many days fron today the sale begin");
+            if (!int.TryParse(Console.ReadLine(), out day)) day = 0;
+            DateStartSale = DateTime.Now.AddDays(day);
+            Console.WriteLine("how many days fron the begining the sale finish");
+            if (!int.TryParse(Console.ReadLine(), out day)) day = 0;
+            DateFinishSale = DateStartSale.AddDays(day);
+            Sale s = new Sale(0, NumProduct, AmountForSale, PriceSale, IsClub, DateStartSale, DateFinishSale);
+            return s;
         }
+        //private static Sale AskSail(int code = 0)
+        //{
+        //    int prodId, count, price;
+        //    bool isForCustomer;
+        //    DateTime start, end;
+
+        //    Console.WriteLine("Enter Product ID:");
+        //    int.TryParse(Console.ReadLine(), out prodId);
+
+        //    Console.WriteLine("Enter Count:");
+        //    int.TryParse(Console.ReadLine(), out count);
+
+        //    Console.WriteLine("Enter Sale Price:");
+        //    int.TryParse(Console.ReadLine(), out price);
+
+        //    Console.WriteLine("Is it for specific customer? (true/false):");
+        //    bool.TryParse(Console.ReadLine(), out isForCustomer);
+
+        //    Console.WriteLine("Enter Start Date (yyyy-mm-dd):");
+        //    if (!DateTime.TryParse(Console.ReadLine(), out start)) start = DateTime.Now;
+
+        //    Console.WriteLine("Enter End Date (yyyy-mm-dd):");
+        //    if (!DateTime.TryParse(Console.ReadLine(), out end)) end = DateTime.Now.AddDays(7);
+
+        //    // קביעת ה-ID (חדש מהקונפיג או קיים)
+        //    int finalId = (code == 0) ? DataSource.Config.GetSailId : code;
+        //    //int finalId = DataSource.GetResolvedId(code);
+
+        //    // החזרה לפי הסדר המדויק שהבנאי דורש
+        //    return new Sale(finalId, prodId, count, price, isForCustomer, start, end);
+        //}
         private static Castumer AskClient(int id = 0)
         {
             string name;
@@ -189,7 +231,7 @@ namespace DalTest
             {
                 Prodact p = AskProdact();
                 s_dal.product.Create(p);
-                Console.WriteLine(" ProductId: "+p.ProductId+ " name: "+p.name+ " category: " + p.category+ " price: " + p.price+ " stok: " + p.stok);
+                Console.WriteLine(" ProductId: "+p.ProductId+ " name: "+p.name+ " category: " + p.category+ " price: " + p.price+ " stok: " + p.amount);
 
             }
             catch (Exception e)
@@ -201,9 +243,9 @@ namespace DalTest
         {
             try
             {
-                Sail s = AskSail();
+                Sale s = AskSale();
                 s_dal.sail.Create(s);
-                Console.WriteLine("SailId: " + s.SailId+ " count: " + s.count+ " PriceSail: " + s.PriceSail+ " CastumerSail: " + s.CastumerSail+ " startDate: " + s.startDate+ " idProduct: " + s.idProduct+ " FinishDate: " + s.FinishDate);
+                Console.WriteLine("SailId: " + s.SailId+ " count: " + s.RequiredAmount + " PriceSail: " + s.salePrice + " CastumerSail: " + s.onlyClub + " startDate: " + s.beginSale + " idProduct: " + s.productId + " FinishDate: " + s.endSale);
             }
             catch (Exception e)
             {
@@ -244,7 +286,7 @@ namespace DalTest
             {
                 Console.WriteLine("enter id");
                 int id = int.Parse(Console.ReadLine());
-                Sail s = AskSail(id);
+                Sale s = AskSale(id);
                 s_dal.sail.Update(s);
             }
             catch (Exception e)

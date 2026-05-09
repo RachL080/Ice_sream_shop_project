@@ -1,0 +1,74 @@
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalXml.deps.json
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalXml.dll
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalXml.pdb
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalFacade.dll
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalList.dll
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\Tools.dll
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalFacade.pdb
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\DalList.pdb
+E:\‏‏פרויקט1 - עותק\DalXml\bin\Debug\net6.0\Tools.pdb
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.csproj.AssemblyReference.cache
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfoInputs.cache
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfo.cs
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.csproj.CoreCompileInputs.cache
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.sourcelink.json
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.csproj.Up2Date
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.dll
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\refint\DalXml.dll
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\DalXml.pdb
+E:\‏‏פרויקט1 - עותק\DalXml\obj\Debug\net6.0\ref\DalXml.dll
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.deps.json
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.dll
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.pdb
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalFacade.dll
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\Tools.dll
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalFacade.pdb
+E:\פרויקט_חדש\DalXml\bin\Debug\net6.0\Tools.pdb
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.AssemblyReference.cache
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfoInputs.cache
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfo.cs
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.CoreCompileInputs.cache
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.sourcelink.json
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.Up2Date
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.dll
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\refint\DalXml.dll
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.pdb
+E:\פרויקט_חדש\DalXml\obj\Debug\net6.0\ref\DalXml.dll
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.deps.json
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.dll
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.pdb
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalFacade.dll
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\Tools.dll
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalFacade.pdb
+D:\פרויקט_חדש\DalXml\bin\Debug\net6.0\Tools.pdb
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.AssemblyReference.cache
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfoInputs.cache
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfo.cs
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.CoreCompileInputs.cache
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.sourcelink.json
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.Up2Date
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.dll
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\refint\DalXml.dll
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.pdb
+D:\פרויקט_חדש\DalXml\obj\Debug\net6.0\ref\DalXml.dll
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.deps.json
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.dll
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalXml.pdb
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalFacade.dll
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\Tools.dll
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\DalFacade.pdb
+T:\פרויקט_חדש\DalXml\bin\Debug\net6.0\Tools.pdb
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.AssemblyReference.cache
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.AssemblyInfo.cs
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.sourcelink.json
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.csproj.Up2Date
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.dll
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\refint\DalXml.dll
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\DalXml.pdb
+T:\פרויקט_חדש\DalXml\obj\Debug\net6.0\ref\DalXml.dll

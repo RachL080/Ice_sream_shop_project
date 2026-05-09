@@ -42,3 +42,73 @@ C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalList\obj\Debug\DalLi
 C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
 C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalList\obj\Debug\DalList.AssemblyInfo.cs
 C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+E:\פרויקט1\bin\DalList.deps.json
+E:\פרויקט1\bin\DalList.dll
+E:\פרויקט1\bin\DalList.pdb
+E:\פרויקט1\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+E:\פרויקט1\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט1\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+E:\פרויקט1\DalList\obj\Debug\DalList.AssemblyInfo.cs
+E:\פרויקט1\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+E:\פרויקט1\DalList\obj\Debug\DalList.sourcelink.json
+E:\פרויקט1\DalList\obj\Debug\DalList.csproj.Up2Date
+E:\פרויקט1\DalList\obj\Debug\DalList.dll
+E:\פרויקט1\DalList\obj\Debug\refint\DalList.dll
+E:\פרויקט1\DalList\obj\Debug\DalList.pdb
+E:\פרויקט1\DalList\obj\Debug\ref\DalList.dll
+E:\‏‏פרויקט1 - עותק\bin\DalList.deps.json
+E:\‏‏פרויקט1 - עותק\bin\DalList.dll
+E:\‏‏פרויקט1 - עותק\bin\DalList.pdb
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.AssemblyInfo.cs
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.sourcelink.json
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.csproj.Up2Date
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.dll
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\refint\DalList.dll
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\DalList.pdb
+E:\‏‏פרויקט1 - עותק\DalList\obj\Debug\ref\DalList.dll
+E:\פרויקט_חדש\bin\DalList.deps.json
+E:\פרויקט_חדש\bin\DalList.dll
+E:\פרויקט_חדש\bin\DalList.pdb
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.AssemblyInfo.cs
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.sourcelink.json
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.Up2Date
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.dll
+E:\פרויקט_חדש\DalList\obj\Debug\refint\DalList.dll
+E:\פרויקט_חדש\DalList\obj\Debug\DalList.pdb
+E:\פרויקט_חדש\DalList\obj\Debug\ref\DalList.dll
+D:\פרויקט_חדש\bin\DalList.deps.json
+D:\פרויקט_חדש\bin\DalList.dll
+D:\פרויקט_חדש\bin\DalList.pdb
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.AssemblyInfo.cs
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.sourcelink.json
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.Up2Date
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.dll
+D:\פרויקט_חדש\DalList\obj\Debug\refint\DalList.dll
+D:\פרויקט_חדש\DalList\obj\Debug\DalList.pdb
+D:\פרויקט_חדש\DalList\obj\Debug\ref\DalList.dll
+T:\פרויקט_חדש\bin\DalList.deps.json
+T:\פרויקט_חדש\bin\DalList.dll
+T:\פרויקט_חדש\bin\DalList.pdb
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.AssemblyReference.cache
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.AssemblyInfo.cs
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.sourcelink.json
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.csproj.Up2Date
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.dll
+T:\פרויקט_חדש\DalList\obj\Debug\refint\DalList.dll
+T:\פרויקט_חדש\DalList\obj\Debug\DalList.pdb
+T:\פרויקט_חדש\DalList\obj\Debug\ref\DalList.dll

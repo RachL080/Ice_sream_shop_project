@@ -1,0 +1,12 @@
+T:\פרויקט_חדש\bin\Tools.deps.json
+T:\פרויקט_חדש\bin\Tools.dll
+T:\פרויקט_חדש\bin\Tools.pdb
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.AssemblyInfo.cs
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.sourcelink.json
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.dll
+T:\פרויקט_חדש\Tools\obj\Debug\refint\Tools.dll
+T:\פרויקט_חדש\Tools\obj\Debug\Tools.pdb
+T:\פרויקט_חדש\Tools\obj\Debug\ref\Tools.dll

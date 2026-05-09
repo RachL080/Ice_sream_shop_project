@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<dal-config>
+	<dal>List</dal>
+	
+	<dal-packages>
+		<List>DalList</List>
+		<Xml>DalXml</Xml>
+	</dal-packages>
+</dal-config>

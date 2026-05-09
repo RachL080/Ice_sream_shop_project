@@ -1,0 +1,60 @@
+E:\פרויקט1\Tools\bin\Debug\net6.0\Tools.deps.json
+E:\פרויקט1\Tools\bin\Debug\net6.0\Tools.dll
+E:\פרויקט1\Tools\bin\Debug\net6.0\Tools.pdb
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.sourcelink.json
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.dll
+E:\פרויקט1\Tools\obj\Debug\net6.0\refint\Tools.dll
+E:\פרויקט1\Tools\obj\Debug\net6.0\Tools.pdb
+E:\פרויקט1\Tools\obj\Debug\net6.0\ref\Tools.dll
+E:\‏‏פרויקט1 - עותק\Tools\bin\Debug\net6.0\Tools.deps.json
+E:\‏‏פרויקט1 - עותק\Tools\bin\Debug\net6.0\Tools.dll
+E:\‏‏פרויקט1 - עותק\Tools\bin\Debug\net6.0\Tools.pdb
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.sourcelink.json
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.dll
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\refint\Tools.dll
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\Tools.pdb
+E:\‏‏פרויקט1 - עותק\Tools\obj\Debug\net6.0\ref\Tools.dll
+E:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.deps.json
+E:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.dll
+E:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.pdb
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.sourcelink.json
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.dll
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\refint\Tools.dll
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.pdb
+E:\פרויקט_חדש\Tools\obj\Debug\net6.0\ref\Tools.dll
+D:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.deps.json
+D:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.dll
+D:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.pdb
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.sourcelink.json
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.dll
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\refint\Tools.dll
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.pdb
+D:\פרויקט_חדש\Tools\obj\Debug\net6.0\ref\Tools.dll
+T:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.deps.json
+T:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.dll
+T:\פרויקט_חדש\Tools\bin\Debug\net6.0\Tools.pdb
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.AssemblyInfo.cs
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.sourcelink.json
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.dll
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\refint\Tools.dll
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\Tools.pdb
+T:\פרויקט_חדש\Tools\obj\Debug\net6.0\ref\Tools.dll

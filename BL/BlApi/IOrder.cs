@@ -1,20 +1,13 @@
 ﻿
-using BL.BO;
 using BO;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace BL.BlApi
+namespace BlApi;
+
+public interface IOrder
 {
-    public interface IOrder
-    {
-        public List<SaleInProdact> AddPoductToOrder(int id, int amount, BO.Order order);
-        public void CalcTotalPriceForProduct(ProductInOrder product);
-        public void CalcTotalPrice(BO.Order order);
-        public void DoOrder(BO.Order order);
-        public void SearchSaleForProduct(ProductInOrder product, bool favorite);
-    }
+     List<SaleInProdact> AddPoductToOrder(int id, int amount, Order ordet);
+     void CalcTotalPriceForProduct(ProductInOrder product);
+     void CalcTotalPrice(Order order);
+     void DoOrder(Order order);
+     void SearchSaleForProduct(ProductInOrder product, bool favorite);
 }

@@ -1,0 +1,18 @@
+03/05/2026 15:34:33	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 15:34:33	End Dal.CastumerImplemantion.Create	finish Create Customer
+03/05/2026 15:34:33	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 15:34:33	End Dal.CastumerImplemantion.Create	finish Create Customer
+03/05/2026 15:34:33	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 15:34:33	End Dal.CastumerImplemantion.Create	finish Create Customer
+03/05/2026 15:35:44	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 15:35:45	End Dal.CastumerImplemantion.Create	finish Create Customer
+03/05/2026 15:39:06	Start Dal.CastumerImplemantion.ReadAll	ReadAll Customer
+03/05/2026 15:39:47	Start Dal.CastumerImplemantion.Update	Update Customer
+03/05/2026 15:40:49	Start Dal.CastumerImplemantion.Delete	Delete Customer
+03/05/2026 15:40:49	End Dal.CastumerImplemantion.Delete	finish Delete Customer
+03/05/2026 16:23:24	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 16:23:24	End Dal.CastumerImplemantion.Create	finish Create Customer
+03/05/2026 16:23:24	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 16:23:24	End Dal.CastumerImplemantion.Create	finish Create Customer
+03/05/2026 16:23:25	Start Dal.CastumerImplemantion.Create	Create Customer
+03/05/2026 16:23:25	End Dal.CastumerImplemantion.Create	finish Create Customer

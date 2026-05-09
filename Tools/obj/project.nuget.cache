@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "cekt7BkjT54=",
+  "dgSpecHash": "qdjyKtGGgdo=",
   "success": true,
-  "projectFilePath": "C:\\learn\\c# מתקדם\\פרויקט\\DotNet2026_6847_3124\\Tools\\Tools.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "E:\\פרויקט_חדש\\Tools\\Tools.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\וינברגר\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.33\\microsoft.windowsdesktop.app.ref.6.0.33.nupkg.sha512",
+    "C:\\Users\\וינברגר\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.33\\microsoft.netcore.app.ref.6.0.33.nupkg.sha512",
+    "C:\\Users\\וינברגר\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.33\\microsoft.aspnetcore.app.ref.6.0.33.nupkg.sha512"
+  ],
   "logs": []
 }

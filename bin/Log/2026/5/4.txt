@@ -1,0 +1,6 @@
+04/05/2026 13:44:22	Start Dal.CastumerImplemantion.Create	Create Customer
+04/05/2026 13:44:22	End Dal.CastumerImplemantion.Create	finish Create Customer
+04/05/2026 13:44:23	Start Dal.CastumerImplemantion.Create	Create Customer
+04/05/2026 13:44:23	End Dal.CastumerImplemantion.Create	finish Create Customer
+04/05/2026 13:44:23	Start Dal.CastumerImplemantion.Create	Create Customer
+04/05/2026 13:44:23	End Dal.CastumerImplemantion.Create	finish Create Customer

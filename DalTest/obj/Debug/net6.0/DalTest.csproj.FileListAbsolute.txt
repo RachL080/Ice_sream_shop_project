@@ -29,3 +29,99 @@ M:\רחלי ברכה וחיה\DotNet2026_6847_3124\DalTest\obj\Debug\net6.0\DalT
 C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalTest\obj\Debug\net6.0\DalTest.dll
 C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalTest\obj\Debug\net6.0\refint\DalTest.dll
 C:\learn\c# מתקדם\פרויקט\DotNet2026_6847_3124\DalTest\obj\Debug\net6.0\DalTest.pdb
+M:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.dll
+M:\פרויקט1\DalTest\obj\Debug\net6.0\refint\DalTest.dll
+M:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.pdb
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.csproj.AssemblyReference.cache
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfoInputs.cache
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfo.cs
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.csproj.CoreCompileInputs.cache
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.sourcelink.json
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.dll
+E:\פרויקט1\DalTest\obj\Debug\net6.0\refint\DalTest.dll
+E:\פרויקט1\DalTest\obj\Debug\net6.0\DalTest.pdb
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.csproj.AssemblyReference.cache
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfoInputs.cache
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfo.cs
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.csproj.CoreCompileInputs.cache
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.sourcelink.json
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.dll
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\refint\DalTest.dll
+E:\‏‏פרויקט1 - עותק\DalTest\obj\Debug\net6.0\DalTest.pdb
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.AssemblyReference.cache
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfoInputs.cache
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfo.cs
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.CoreCompileInputs.cache
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.sourcelink.json
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.dll
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\refint\DalTest.dll
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.pdb
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.exe
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.deps.json
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.runtimeconfig.json
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.dll
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.pdb
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalFacade.dll
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalList.dll
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalXml.dll
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\Tools.dll
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalFacade.pdb
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalList.pdb
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalXml.pdb
+E:\פרויקט_חדש\DalTest\bin\Debug\net6.0\Tools.pdb
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.Up2Date
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.genruntimeconfig.cache
+E:\פרויקט_חדש\DalTest\obj\Debug\net6.0\ref\DalTest.dll
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.exe
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.deps.json
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.runtimeconfig.json
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.dll
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.pdb
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalFacade.dll
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalList.dll
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalXml.dll
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\Tools.dll
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalFacade.pdb
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalList.pdb
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalXml.pdb
+D:\פרויקט_חדש\DalTest\bin\Debug\net6.0\Tools.pdb
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.AssemblyReference.cache
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfoInputs.cache
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfo.cs
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.CoreCompileInputs.cache
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.sourcelink.json
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.Up2Date
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.dll
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\refint\DalTest.dll
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.pdb
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.genruntimeconfig.cache
+D:\פרויקט_חדש\DalTest\obj\Debug\net6.0\ref\DalTest.dll
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.exe
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.deps.json
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.runtimeconfig.json
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.dll
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalTest.pdb
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalFacade.dll
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalList.dll
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalXml.dll
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\Tools.dll
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalFacade.pdb
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalList.pdb
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\DalXml.pdb
+T:\פרויקט_חדש\DalTest\bin\Debug\net6.0\Tools.pdb
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.AssemblyReference.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.AssemblyInfo.cs
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.sourcelink.json
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.csproj.Up2Date
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.dll
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\refint\DalTest.dll
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.pdb
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\DalTest.genruntimeconfig.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\net6.0\ref\DalTest.dll

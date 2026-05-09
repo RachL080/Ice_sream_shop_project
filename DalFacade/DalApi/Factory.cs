@@ -1,6 +1,4 @@
-﻿
-
-namespace DalApi;
+﻿namespace DalApi;
 using static DalApi.DalConfig;
 using System.Reflection;
 

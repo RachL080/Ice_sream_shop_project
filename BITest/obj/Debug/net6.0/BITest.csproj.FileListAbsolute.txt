@@ -1,0 +1,6 @@
+E:\פרויקט_חדש\BITest\obj\Debug\net6.0\BITest.csproj.AssemblyReference.cache
+E:\פרויקט_חדש\BITest\obj\Debug\net6.0\BITest.GeneratedMSBuildEditorConfig.editorconfig
+E:\פרויקט_חדש\BITest\obj\Debug\net6.0\BITest.AssemblyInfoInputs.cache
+E:\פרויקט_חדש\BITest\obj\Debug\net6.0\BITest.AssemblyInfo.cs
+E:\פרויקט_חדש\BITest\obj\Debug\net6.0\BITest.csproj.CoreCompileInputs.cache
+E:\פרויקט_חדש\BITest\obj\Debug\net6.0\BITest.sourcelink.json

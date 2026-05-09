@@ -1,23 +1,11 @@
-﻿using BL.BlApi;
-using BL.BO;
-using BO;
-using DalApi;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
+namespace BlApi;
 
-namespace BlApi
+public interface IBl
 {
-    public interface IBl
-    {
-        public Iproduct Prodact { get; }
-        public ICastumer Customer { get; }
-        public ISale Sale { get; }
-        public IOrder Order { get; }
-
-
-    }
+    public ICastumer Custumer { get; }
+    public ISale Sale { get; }
+    public IProdact Prodact { get; }
+    public IOrder Order { get; }
 }
 

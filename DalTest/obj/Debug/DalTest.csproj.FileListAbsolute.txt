@@ -1,0 +1,17 @@
+T:\פרויקט_חדש\bin\DalTest.exe
+T:\פרויקט_חדש\bin\DalTest.deps.json
+T:\פרויקט_חדש\bin\DalTest.runtimeconfig.json
+T:\פרויקט_חדש\bin\DalTest.dll
+T:\פרויקט_חדש\bin\DalTest.pdb
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.csproj.AssemblyReference.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.GeneratedMSBuildEditorConfig.editorconfig
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.AssemblyInfoInputs.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.AssemblyInfo.cs
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.csproj.CoreCompileInputs.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.sourcelink.json
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.csproj.Up2Date
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.dll
+T:\פרויקט_חדש\DalTest\obj\Debug\refint\DalTest.dll
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.pdb
+T:\פרויקט_חדש\DalTest\obj\Debug\DalTest.genruntimeconfig.cache
+T:\פרויקט_חדש\DalTest\obj\Debug\ref\DalTest.dll
